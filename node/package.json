@@ -1,0 +1,15 @@
+
+{
+  "name": "devops-experiment-3",
+  "version": "1.0.0",
+  "description": "GitHub Actions linting and testing",
+  "main": "app.js",
+  "scripts": {
+    "lint": "eslint .",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "eslint": "^9.0.0",
+    "jest": "^29.7.0"
+  }
+}
